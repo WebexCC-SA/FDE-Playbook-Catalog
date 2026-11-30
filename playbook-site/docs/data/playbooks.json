@@ -76,6 +76,34 @@
   },
   "playbooks": [
     {
+      "id": "ai-memory-for-returning-voice-callers",
+      "title": "Use AI Memory for returning voice callers",
+      "summary": "Verify customer insight creation, use by a returning caller's AI agent, and display in Agent Desktop Customer Journey.",
+      "verticals": [],
+      "channels": [
+        "voice"
+      ],
+      "features": [
+        "ai-agent-autonomous-voice"
+      ],
+      "customerJourneys": [
+        "customer-service"
+      ],
+      "integrations": [
+        "jds"
+      ],
+      "complexity": "intermediate",
+      "lastValidated": "2026-11-28",
+      "keywords": [
+        "ai-memory",
+        "customer-insights",
+        "returning-caller",
+        "customer-journey"
+      ],
+      "requiresRebinding": false,
+      "url": "playbooks/ai-memory-for-returning-voice-callers/"
+    },
+    {
       "id": "configure-custom-data-custom-events-ai-agents",
       "title": "Configure Custom Data and Custom Events for AI Agents",
       "summary": "Pass session data to an Autonomous Voice AI Agent, handle source-flow action exits through VAV2, parse MetaData, and return fulfillment data to continue the same conversation.",
