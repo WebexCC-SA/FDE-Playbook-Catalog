@@ -318,6 +318,35 @@
       ],
       "requiresRebinding": false,
       "url": "playbooks/post-call-ai-summary-to-jds/"
+    },
+    {
+      "id": "voice-flow-sms-and-email-confirmations",
+      "title": "Send SMS and email confirmations from Webex Voice Flow",
+      "summary": "Use one Voice Flow contract for requested SMS and email confirmations on inbound and outbound campaign calls.",
+      "verticals": [],
+      "channels": [
+        "voice",
+        "sms",
+        "email"
+      ],
+      "features": [
+        "ai-agent-autonomous-voice"
+      ],
+      "customerJourneys": [
+        "proactive-notifications"
+      ],
+      "integrations": [],
+      "complexity": "intermediate",
+      "lastValidated": "2026-11-28",
+      "keywords": [
+        "voice-flow",
+        "sms-confirmation",
+        "email-confirmation",
+        "source-flow-fulfillment",
+        "campaign"
+      ],
+      "requiresRebinding": false,
+      "url": "playbooks/voice-flow-sms-and-email-confirmations/"
     }
   ]
 }
