@@ -205,6 +205,32 @@
       "url": "playbooks/google-maps-mcp-autonomous-voice-sms/"
     },
     {
+      "id": "outbound-campaign-screening-and-voicemail",
+      "title": "Handle call screening and voicemail in Webex outbound campaigns",
+      "summary": "Route detected voicemail to an approved callback message and test live pickup and handset screening with a Webex outbound IVR campaign.",
+      "verticals": [],
+      "channels": [
+        "voice"
+      ],
+      "features": [
+        "ai-agent-autonomous-voice"
+      ],
+      "customerJourneys": [
+        "proactive-notifications"
+      ],
+      "integrations": [],
+      "complexity": "intermediate",
+      "lastValidated": "2026-11-29",
+      "keywords": [
+        "outbound-campaign",
+        "call-screening",
+        "answering-machine-detection",
+        "voicemail"
+      ],
+      "requiresRebinding": false,
+      "url": "playbooks/outbound-campaign-screening-and-voicemail/"
+    },
+    {
       "id": "post-call-ai-summary-reporting",
       "title": "Retrieve AI Assistant Post-Call Summaries for Supervisor Reporting",
       "summary": "Retrieve AI Assistant wrap-up summaries after contact completion and expose selected fields through a historical Analyzer report for supervisor visibility.",
