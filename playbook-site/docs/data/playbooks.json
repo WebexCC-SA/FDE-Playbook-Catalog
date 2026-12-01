@@ -347,6 +347,32 @@
       ],
       "requiresRebinding": false,
       "url": "playbooks/voice-flow-sms-and-email-confirmations/"
+    },
+    {
+      "id": "webex-ai-agent-engine-migration",
+      "title": "Webex AI Agent Engine Migration Playbook",
+      "summary": "Migrate an existing autonomous voice agent from Webex AI Pro 1.0 to its corresponding 2.0 engine. Test a separate candidate, compare both versions with controlled voice traffic, and retain a rollback path.",
+      "verticals": [],
+      "channels": [
+        "voice"
+      ],
+      "features": [
+        "ai-agent-autonomous-voice"
+      ],
+      "customerJourneys": [
+        "routing-transfer"
+      ],
+      "integrations": [],
+      "complexity": "intermediate",
+      "lastValidated": "2026-11-30",
+      "keywords": [
+        "engine-migration",
+        "optimize-instructions",
+        "traffic-allocation",
+        "rollback"
+      ],
+      "requiresRebinding": false,
+      "url": "playbooks/webex-ai-agent-engine-migration/"
     }
   ]
 }
